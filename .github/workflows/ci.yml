@@ -47,7 +47,7 @@ jobs:
       - name: Test Required Sections
         run: |
           grep -qi "Home" index.html
-          grep -qi "Available Books" index.html
+          grep -q '<h2>Available Books</h2>' index.html
           grep -qi "Contact Us" index.html
           echo "All website tests passed"
 
