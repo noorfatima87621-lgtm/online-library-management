@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Library Management</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6fa;
+            color: #263449;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        nav {
+            background-color: #141e30;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f5c16c;
+        }
+
+        section {
+            padding: 45px 10%;
+            min-height: 180px;
+        }
+
+        h2 {
+            color: #243b55;
+            margin-bottom: 15px;
+        }
+
+        .books {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .book {
+            background: white;
+            padding: 22px;
+            border-radius: 10px;
+            flex: 1 1 200px;
+            box-shadow: 0 3px 10px #00000015;
+        }
+
+        .book h3 {
+            color: #243b55;
+            margin-bottom: 8px;
+        }
+
+        .available {
+            color: green;
+            font-weight: bold;
+        }
+
+        .contact {
+            background-color: #e4ebf3;
+        }
+
+        footer {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+
+            section {
+                padding: 30px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Online Library Management System</h1>
+        <p>Your digital gateway to knowledge and learning</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#books">Available Books</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+        <h2>Welcome to Our Library</h2>
+        <p>
+            Welcome to the Online Library Management System.
+            Explore our collection of books and discover new
+            opportunities for learning and knowledge.
+        </p>
+    </section>
+
+    <section id="books">
+        <h2>Available Books</h2>
+        <p>Explore some of the books available in our library.</p>
+
+        <div class="books">
+
+            <div class="book">
+                <h3>Introduction to Computer Science</h3>
+                <p>Author: John Smith</p>
+                <p class="available">Available</p>
+            </div>
+
+            <div class="book">
+                <h3>Web Development Basics</h3>
+                <p>Author: Sarah Johnson</p>
+                <p class="available">Available</p>
+            </div>
+
+            <div class="book">
+                <h3>Cloud Computing</h3>
+                <p>Author: Michael Brown</p>
+                <p class="available">Available</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>Email: library@example.com</p>
+        <p>Phone: +92 300 1234567</p>
+        <p>Address: University Library, Pakistan</p>
+    </section>
+
+    <footer>
+        <p>Online Library Management System | Department of Computer Science</p>
+        <p>© 2026 All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
